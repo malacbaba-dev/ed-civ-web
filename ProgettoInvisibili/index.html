@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <title>Le medicine non funzionano</title>
+  </head>
+  <body>
+    <nav>
+      <span>Le medicine non funzionano</span>
+      <p>Bellino Alessandra, Lizzi Filippo, Lorusso Alessandro</p>
+    </nav>
+    <h1>Le medicine non funzionano</h1>
+    <p class="intro">
+      Questo progetto è basato sul capitolo 10 "Le medicine non funzionano" del
+      libro "Invisibili" di Caroline Criado Perez.<br />
+      Il capitolo mostra come la medicina sia stata costruita principalmente sui
+      dati maschili.
+    </p>
+    <div class="grafici-grid">
+      <div class="colonna-sinistra">
+        <div class="grafico">
+          <h2>Illustrazioni nei manuali medici</h2>
+          <canvas id="grafico1"></canvas>
+          <p>
+            Il fatto che i manuali medici mostrino prevalentemente corpi
+            maschili porta a minore conoscenza del corpo femminile, diagnosi
+            meno accurate nelle donne e invisibilità di sintomi specifici
+            femminili.
+          </p>
+        </div>
+        <div class="grafico">
+          <h2>Sintomi dell'infarto nelle donne</h2>
+          <canvas id="grafico2"></canvas>
+          <p>
+            I sintomi dell’infarto nelle donne sono spesso diversi da quelli
+            maschili, molte diagnosi vengono ritardate perché la medicina
+            considera standard i sintomi maschili.
+          </p>
+        </div>
+      </div>
+      <div class="grafico grafico-destra">
+        <h2>Esclusione dai test clinici</h2>
+        <canvas id="grafico3"></canvas>
+        <p>
+          Per molti anni le donne sono state escluse dai test clinici. Questo ha
+          portato a farmaci meno efficaci e più pericolosi per le donne, con
+          effetti collaterali più gravi e dosaggi non ottimali.
+        </p>
+      </div>
+    </div>
+    <footer>
+      <p>Fonti: Libro "Invisibili" di Caroline Criado Perez</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
